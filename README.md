@@ -22,6 +22,10 @@ npm run preview
 
 The build is a static Vite bundle in `dist/`. Fonts are self-hosted from `@fontsource`; the page makes no external font or image requests.
 
+### Standalone preview
+
+`preview/youcanbemore-homepage.html` is a self-contained copy of the production build: the stylesheet, JavaScript, the Playfair Display and Inter font files and the favicon are all inlined as data URIs. It opens directly in Chrome (double-click it, or choose **File → Open File…**) with no server, no network connection and no preview proxy, which makes it the quickest way to review the rendered design.
+
 ## Content integrity
 
 All visible copy is taken verbatim from **Section 8** of the build brief. The approved hero headline is **“THERE IS MORE IN YOU...”** (with its ellipsis). The brief’s ten numbered sections are represented as nine content sections inside `<main>` plus the footer; the header/navigation sits above them. Their order, headings, paragraphs, CTA labels and punctuation are preserved; nothing has been paraphrased, shortened, expanded or replaced with conversion copy.
