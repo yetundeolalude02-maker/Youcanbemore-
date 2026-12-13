@@ -272,12 +272,26 @@ p:last-child{margin-bottom:0}
 
 /* ---------- Stories ---------- */
 .stories{background:var(--white)}
-.placeholder-panel{
-  border:2px dashed var(--lav-300);border-radius:var(--r-panel);
-  background:var(--lav-50);padding:56px 40px;text-align:center;
-  font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);color:var(--plum-700);
-  max-width:860px;margin:0 auto 36px;
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative;z-index:1;margin-bottom:40px}
+.testimonial-card{
+  background:var(--lav-50);border:1px solid var(--line);border-radius:var(--r-card);
+  padding:30px 28px;display:flex;flex-direction:column;position:relative;
+  transition:transform .3s ease,box-shadow .3s ease;
 }
+.testimonial-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-card)}
+.testimonial-card .quote-mark{
+  font-family:var(--serif);font-size:52px;line-height:.6;color:var(--sand);
+  margin-bottom:18px;font-weight:600;
+}
+.testimonial-card blockquote{font-size:15.5px;color:#3E3650;flex:1}
+.testimonial-card blockquote p{margin-bottom:1em}
+.testimonial-card blockquote p:last-child{margin-bottom:0}
+.testimonial-meta{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cohort-tag{
+  font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--plum-800);color:#fff;padding:6px 12px;border-radius:var(--r-pill);
+}
+.testimonial-name{font-weight:600;font-size:14px;color:var(--plum-900)}
 .stories .btn-row{justify-content:center}
 
 /* ---------- Founder ---------- */
@@ -287,13 +301,24 @@ p:last-child{margin-bottom:0}
 .founder-arch{
   width:min(360px,86%);aspect-ratio:4/4.8;border-radius:200px 200px 24px 24px;
   background:linear-gradient(160deg,var(--lav-200) 0%,var(--sand-soft) 100%);
-  display:grid;place-items:center;position:relative;overflow:hidden;
+  position:relative;overflow:hidden;
   box-shadow:var(--shadow-soft);
 }
 .founder-arch::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.45);top:-70px;right:-70px}
-.founder-arch svg{width:110px;height:110px;color:var(--plum-800);position:relative;z-index:1}
+.founder-arch img{width:100%;height:100%;object-fit:contain;object-position:center bottom;position:relative;z-index:1}
 .founder-sub{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--plum-700);margin:14px 0 22px}
 .welcome-line{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);color:var(--plum-900);margin:26px 0 30px}
+.founder-bio{
+  max-width:860px;margin:72px auto 0;text-align:center;position:relative;z-index:1;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--r-panel);
+  padding:52px 48px;box-shadow:var(--shadow-card);
+}
+.founder-bio h3{font-size:clamp(24px,3vw,32px);margin-bottom:22px}
+.founder-bio p{max-width:68ch;margin-left:auto;margin-right:auto}
+.founder-bio .conviction{
+  font-family:var(--serif);font-size:clamp(20px,2.4vw,25px);color:var(--plum-900);
+  margin-top:26px;
+}
 
 /* ---------- Final CTA ---------- */
 .final-cta{
@@ -340,6 +365,7 @@ p:last-child{margin-bottom:0}
   .problem-grid,.belief-grid,.founder-grid{grid-template-columns:1fr;gap:44px}
   .belief-visual{max-width:520px}
   .path-grid{grid-template-columns:1fr 1fr}
+  .testimonial-grid{grid-template-columns:1fr 1fr}
   .framework-grid{grid-template-columns:1fr 1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
 }
@@ -359,7 +385,9 @@ p:last-child{margin-bottom:0}
   .header-cta{display:none}
   .menu-toggle{display:block}
   .path-grid{grid-template-columns:1fr}
+  .testimonial-grid{grid-template-columns:1fr}
   .framework-grid{grid-template-columns:1fr}
+  .founder-bio{padding:38px 26px;margin-top:52px}
   .outcome-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr;gap:36px}
   .btn-row .btn{width:100%;justify-content:center}
@@ -629,7 +657,34 @@ p:last-child{margin-bottom:0}
       <p>Growth becomes more meaningful when we can see how learning translates into everyday life.</p>
       <p>Hear from people who have experienced the BEMORE Blueprint and taken intentional steps in their personal growth journeys.</p>
     </div>
-    <div class="placeholder-panel reveal" role="note">[Insert selected participant testimonials and approved photographs.]</div>
+    <div class="testimonial-grid">
+      <article class="testimonial-card reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>
+          <p>Congratulations ma&rsquo;am &ldquo;You can be more&rdquo;has successfully come to an end.I can&rsquo;t say finally because I didn&rsquo;t want it to end.</p>
+          <p>Thank you for engaging us in so many extraordinary ways,for the teachings,the assignments that gave us deep insights and making us remind ourselves &ldquo;We really can be more&rdquo; for the master classes it was really a handful😌Super glad to be part of this journey.Not to forget the therapy sessions😂you really did give us all listening ears even in your tight schedule,also the inspiring knowledge from each participants.</p>
+          <p>Thanks coach❤️definitely having new knowledge that&rsquo;ll stick with me for a lifetime👌</p>
+        </blockquote>
+        <div class="testimonial-meta"><span class="cohort-tag">Cohort 1</span></div>
+      </article>
+      <article class="testimonial-card reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>
+          <p>I have always been in your DM before You can be more and you have always been having the right words to my situations which have helped me push forward.</p>
+          <p>I will never forget how you pushed me through my last break up, I know it was from God through you- thank you for being present.</p>
+          <p>I didn&rsquo;t even know how i walked out of that situation. I&rsquo;m fine and better now</p>
+          <p>Thank you so much, I love youuuu❤️</p>
+        </blockquote>
+        <div class="testimonial-meta"><span class="cohort-tag">Cohort 1</span><span class="testimonial-name">INAOLUWA</span></div>
+      </article>
+      <article class="testimonial-card reveal">
+        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+        <blockquote>
+          <p>Hmmmmmm a lot to say smiling but I&rsquo;ll cut it short and say A VERY BIG THANK YOU for this amazing opportunity</p>
+        </blockquote>
+        <div class="testimonial-meta"><span class="cohort-tag">Cohort 1</span></div>
+      </article>
+    </div>
     <div class="btn-row reveal">
       <a class="btn btn-primary" href="#final-cta">Read More Success Stories <span class="arr" aria-hidden="true">→</span></a>
     </div>
@@ -643,9 +698,9 @@ p:last-child{margin-bottom:0}
     <i class="shape-ring" style="width:100px;height:100px;bottom:50px;left:6%"></i>
   </div>
   <div class="wrap founder-grid">
-    <div class="founder-visual reveal" aria-hidden="true">
+    <div class="founder-visual reveal">
       <div class="founder-arch">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg>
+        <img src="assets/founder.png" alt="Coach Yetunde Oloyede, founder of You Can Be More, seated and smiling" width="1086" height="1448">
       </div>
     </div>
     <div class="reveal">
@@ -657,8 +712,15 @@ p:last-child{margin-bottom:0}
       <p>My desire is to create a platform where people can learn, discover themselves, develop their capacity and take intentional steps towards becoming more.</p>
       <p>This is bigger than a programme. It is about building a culture of continuous growth.</p>
       <p class="welcome-line">Welcome to You Can Be More.</p>
-      <a class="btn btn-primary" href="#final-cta">Meet the Founder <span class="arr" aria-hidden="true">→</span></a>
+      <a class="btn btn-primary" href="#founder-bio">Meet the Founder <span class="arr" aria-hidden="true">→</span></a>
     </div>
+  </div>
+  <div class="founder-bio reveal" id="founder-bio">
+    <h3>Meet the Founder – Coach Yetunde Oloyede</h3>
+    <p>Yetunde Oloyede is a personal development advocate, mentor, and the founder of You Can Be More. She is passionate about helping individuals discover their potential, gain clarity, embrace purpose, and become intentional about their growth.</p>
+    <p>She believes that becoming more is a deliberate process that requires self-awareness, the right mindset, discipline, and intentional action.</p>
+    <p>Through You Can Be More, she creates opportunities for people to challenge limitations, develop their capacity, and become the best expression of who they are.</p>
+    <p class="conviction">Her conviction is simple: You don&rsquo;t rise by chance. You rise by design.</p>
   </div>
 </section>
 

@@ -7,8 +7,9 @@ Brand line: *You don't rise by chance. You rise by design.*
 
 - `index.html` — the complete homepage (semantic HTML, embedded CSS + small vanilla JS).
   No build step, no backend, no forms, no extra pages.
-- `assets/` — temporary placeholder photography (warm, inclusive, non-identifiable
-  stock-style imagery). These are **not** the founder or real participants.
+- `assets/` — photography. `founder.png` is the approved founder portrait
+  (Coach Yetunde Oloyede). The remaining images are temporary placeholder
+  photography (warm, inclusive, non-identifiable stock-style imagery).
 
 ## Run locally
 
@@ -24,9 +25,13 @@ All homepage copy is reproduced exactly from the supplied source document
 Bracketed placeholders (testimonials, contact details, social links) are retained
 verbatim. No testimonials, statistics, prices, logos, or contact details were invented.
 
+## Owner-supplied content (added after initial build)
+
+- Founder portrait (`assets/founder.png`) and founder biography — Section 8.
+- Real Cohort 1 participant testimonials — Section 7 (three stories, including
+  INAOLUWA's). Transcribed exactly as supplied; wording can be adjusted on request.
+
 ## Still needed from the project owner
 
-- Approved founder photograph and biography (founder section currently uses an abstract composition).
-- Selected participant testimonials and approved photographs (Section 7 placeholder).
 - Official email/contact details and social media links (footer placeholders).
 - Confirmation of CTA destinations once booking/community pages exist.
