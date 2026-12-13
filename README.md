@@ -27,9 +27,23 @@ verbatim. No testimonials, statistics, prices, logos, or contact details were in
 
 ## Owner-supplied content (added after initial build)
 
+- Official YCM logo (`assets/logo.png`) — header and footer; `assets/favicon.png`
+  derived from it for the browser tab.
 - Founder portrait (`assets/founder.png`) and founder biography — Section 8.
 - Real Cohort 1 participant testimonials — Section 7 (three stories, including
   INAOLUWA's). Transcribed exactly as supplied; wording can be adjusted on request.
+
+## Brand colours (sampled from owner's flyer & logo)
+
+| Role | Hex |
+|---|---|
+| Brand red (buttons, final CTA) | `#900000` |
+| Deep brand red (headings) | `#761201` |
+| Bright red (hover) | `#A81B00` |
+| Brand orange (accents, glows) | `#FF9C00` / `#E8850C` |
+| Brand gold (decorative accents) | `#E8A33D` |
+| Brand black (dark sections, footer) | `#150706` / `#0A0403` |
+| Warm cream (page background) | `#FBF5EE` |
 
 ## Still needed from the project owner
 
