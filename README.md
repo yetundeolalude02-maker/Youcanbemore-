@@ -7,19 +7,20 @@ Brand line: *You can start where you are and grow into more.*
 
 | File | Page | Content |
 |---|---|---|
-| `index.html` | Home | Hero, The Problem, Our Belief, What Becoming More Can Look Like, Final CTA |
-| `about.html` | About Us | A Message From the Founder + Meet the Founder – Coach Yetunde Oloyede |
-| `programmes.html` | Programmes | How We Help You Grow (Blueprint + Coaching) + The B.E.M.O.R.E. Framework |
+| `index.html` | Home | Two-column hero (headline, tagline, intro, CTAs + photograph), The Problem, How We Help You Grow (pathway overview cards → linked pages), The B.E.M.O.R.E. Framework, What Becoming More Can Look Like, Final CTA |
+| `about.html` | About Us | Our Belief (growth philosophy), A Message From the Founder, Meet the Founder – Coach Yetunde Oloyede |
+| `programmes.html` | Programmes | BEMORE Blueprint + One-on-One Coaching (full blocks) |
 | `community.html` | Community | BEMORE Community block + content placeholder |
 | `success-stories.html` | Success Stories | Real People. Real Growth. + Cohort 1 testimonials |
-| `resources.html` | Resources | Content placeholder (awaiting owner content) |
+| `resources.html` | Resources | Structured placeholder grid (awaiting owner content) |
 | `contact.html` | Contact Us | Contact + social media placeholders |
 
 ## Shared files
 
 - `styles.css` — the BEMORE design system (warm red/orange brand palette, Fraunces + Inter).
 - `main.js` — sticky header, mobile menu, scroll-reveal (vanilla JS, no dependencies).
-- `assets/` — official YCM logo, favicon, founder portrait, placeholder photography.
+- `assets/` — official YCM logo, favicon, founder portrait, hero photograph and
+  placeholder photography.
 - `BEMORE-Preview.html` — self-contained Chrome preview of the Home page (CSS/JS/images embedded).
 
 ## Run locally

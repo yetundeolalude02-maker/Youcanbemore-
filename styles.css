@@ -182,7 +182,7 @@ p:last-child{margin-bottom:0}
 }
 
 /* ---------- Pathways ---------- */
-.pathways{background:var(--white)}
+.pathways{background:linear-gradient(180deg,var(--lav-50) 0%,var(--cream) 100%)}
 .path-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative;z-index:1}
 .path-card{
   background:var(--cream);border:1px solid var(--line);border-radius:var(--r-card);
@@ -194,7 +194,7 @@ p:last-child{margin-bottom:0}
 .path-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .path-card:hover .path-media img{transform:scale(1.05)}
 .path-body{padding:28px;display:flex;flex-direction:column;flex:1}
-.path-body h3{margin-bottom:6px}
+.path-body h3,.path-body h2{margin-bottom:6px;font-family:var(--serif);font-weight:500;color:var(--plum-900);letter-spacing:-.01em}
 .path-tag{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--plum-500);margin-bottom:14px}
 .path-body p{font-size:15.5px;color:#5A3A30}
 .path-body .btn{margin-top:auto;align-self:flex-start}
@@ -430,3 +430,13 @@ p:last-child{margin-bottom:0}
   .placeholder-panel{padding:40px 24px}
   .contact-card{padding:36px 24px}
 }
+
+/* ---------- Resources page structure ---------- */
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:860px;margin:32px auto 0}
+.placeholder-card{
+  border:2px dashed var(--lav-300);border-radius:var(--r-card);
+  background:var(--lav-50);min-height:150px;
+  display:grid;place-items:center;padding:24px;text-align:center;
+}
+.placeholder-card p{font-family:var(--serif);font-size:16px;color:var(--plum-700);margin:0}
+@media (max-width:768px){ .resource-grid{grid-template-columns:1fr} }
