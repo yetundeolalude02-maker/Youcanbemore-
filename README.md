@@ -1,15 +1,26 @@
-# You Can Be More (BEMORE) — Homepage
+# You Can Be More (BEMORE) — Website
 
-One responsive homepage for the You Can Be More personal growth and development platform.
+Responsive multi-page website for the You Can Be More personal growth and development platform.
 Brand line: *You can start where you are and grow into more.*
 
-## What is here
+## Pages
 
-- `index.html` — the complete homepage (semantic HTML, embedded CSS + small vanilla JS).
-  No build step, no backend, no forms, no extra pages.
-- `assets/` — photography. `founder.png` is the approved founder portrait
-  (Coach Yetunde Oloyede). The remaining images are temporary placeholder
-  photography (warm, inclusive, non-identifiable stock-style imagery).
+| File | Page | Content |
+|---|---|---|
+| `index.html` | Home | Hero, The Problem, Our Belief, What Becoming More Can Look Like, Final CTA |
+| `about.html` | About Us | A Message From the Founder + Meet the Founder – Coach Yetunde Oloyede |
+| `programmes.html` | Programmes | How We Help You Grow (Blueprint + Coaching) + The B.E.M.O.R.E. Framework |
+| `community.html` | Community | BEMORE Community block + content placeholder |
+| `success-stories.html` | Success Stories | Real People. Real Growth. + Cohort 1 testimonials |
+| `resources.html` | Resources | Content placeholder (awaiting owner content) |
+| `contact.html` | Contact Us | Contact + social media placeholders |
+
+## Shared files
+
+- `styles.css` — the BEMORE design system (warm red/orange brand palette, Fraunces + Inter).
+- `main.js` — sticky header, mobile menu, scroll-reveal (vanilla JS, no dependencies).
+- `assets/` — official YCM logo, favicon, founder portrait, placeholder photography.
+- `BEMORE-Preview.html` — self-contained Chrome preview of the Home page (CSS/JS/images embedded).
 
 ## Run locally
 
@@ -17,21 +28,6 @@ Brand line: *You can start where you are and grow into more.*
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
-
-## Content integrity
-
-All homepage copy is reproduced exactly from the supplied source document
-(`HOME PAGE — YOU CAN BE MORE website.docx`, transcribed in the Lovable build brief).
-Bracketed placeholders (testimonials, contact details, social links) are retained
-verbatim. No testimonials, statistics, prices, logos, or contact details were invented.
-
-## Owner-supplied content (added after initial build)
-
-- Official YCM logo (`assets/logo.png`) — header and footer; `assets/favicon.png`
-  derived from it for the browser tab.
-- Founder portrait (`assets/founder.png`) and founder biography — Section 8.
-- Real Cohort 1 participant testimonials — Section 7 (three stories, including
-  INAOLUWA's). Transcribed exactly as supplied; wording can be adjusted on request.
 
 ## Brand colours (sampled from owner's flyer & logo)
 
@@ -45,7 +41,16 @@ verbatim. No testimonials, statistics, prices, logos, or contact details were in
 | Brand black (dark sections, footer) | `#150706` / `#0A0403` |
 | Warm cream (page background) | `#FBF5EE` |
 
+## Content integrity
+
+All website copy is reproduced exactly from the supplied source document and owner
+additions (founder bio, Cohort 1 testimonials, brand statement). Bracketed
+placeholders are retained where content has not yet been supplied. No testimonials,
+statistics, prices, logos, or contact details were invented.
+
 ## Still needed from the project owner
 
-- Official email/contact details and social media links (footer placeholders).
+- Official email/contact details and social media links (footer + Contact page).
+- Resources page content (articles, guides, tools, downloads).
+- Community page details (events, gatherings, joining information).
 - Confirmation of CTA destinations once booking/community pages exist.
