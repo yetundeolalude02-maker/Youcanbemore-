@@ -1,7 +1,7 @@
 # You Can Be More (BEMORE) — Homepage
 
 One responsive homepage for the You Can Be More personal growth and development platform.
-Brand line: *You don't rise by chance. You rise by design.*
+Brand line: *You can start where you are and grow into more.*
 
 ## What is here
 
