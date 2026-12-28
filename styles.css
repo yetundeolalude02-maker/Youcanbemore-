@@ -180,6 +180,8 @@ p:last-child{margin-bottom:0}
   padding:24px 28px;background:var(--white);border-radius:20px;border-left:5px solid var(--sand);
   box-shadow:var(--shadow-card);margin:28px 0;
 }
+.belief .section-head{margin-bottom:34px}
+.belief .btn-row{justify-content:center}
 
 /* ---------- Pathways ---------- */
 .pathways{background:linear-gradient(180deg,var(--lav-50) 0%,var(--cream) 100%)}
@@ -287,6 +289,7 @@ p:last-child{margin-bottom:0}
 .founder-arch img{width:100%;height:100%;object-fit:contain;object-position:center bottom;position:relative;z-index:1}
 .founder-sub{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--plum-700);margin:14px 0 22px}
 .welcome-line{font-family:var(--serif);font-size:clamp(22px,2.6vw,28px);color:var(--plum-900);margin:26px 0 30px}
+.founder .btn-row{margin-top:30px}
 .founder-bio{
   max-width:860px;margin:72px auto 0;text-align:center;position:relative;z-index:1;
   background:var(--white);border:1px solid var(--line);border-radius:var(--r-panel);

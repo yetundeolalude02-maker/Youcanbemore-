@@ -7,7 +7,7 @@ Brand line: *You can start where you are and grow into more.*
 
 | File | Page | Content |
 |---|---|---|
-| `index.html` | Home | Two-column hero (headline, tagline, intro, CTAs + photograph), The Problem, How We Help You Grow (pathway overview cards → linked pages), The B.E.M.O.R.E. Framework, What Becoming More Can Look Like, Final CTA |
+| `index.html` | Home | Two-column hero (headline, tagline, intro, CTAs + photograph), The Problem, Our Belief, How We Help You Grow (pathway overview cards → linked pages), The B.E.M.O.R.E. Framework, What Becoming More Can Look Like, Real People. Real Growth. (testimonial teaser → Success Stories), A Message From the Founder (teaser → About), Final CTA |
 | `about.html` | About Us | Our Belief (growth philosophy), A Message From the Founder, Meet the Founder – Coach Yetunde Oloyede |
 | `programmes.html` | Programmes | BEMORE Blueprint + One-on-One Coaching (full blocks) |
 | `community.html` | Community | BEMORE Community block + content placeholder |
@@ -22,6 +22,8 @@ Brand line: *You can start where you are and grow into more.*
 - `assets/` — official YCM logo, favicon, founder portrait, hero photograph and
   placeholder photography.
 - `BEMORE-Preview.html` — self-contained Chrome preview of the Home page (CSS/JS/images embedded).
+- `previews/` — self-contained Chrome previews of all 7 pages (open `previews/index.html`;
+  nav links open the sibling preview files).
 
 ## Run locally
 
