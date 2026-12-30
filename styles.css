@@ -253,7 +253,7 @@ p:last-child{margin-bottom:0}
 
 /* ---------- Stories ---------- */
 .stories{background:var(--white)}
-.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;position:relative;z-index:1;margin-bottom:40px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;position:relative;z-index:1;margin-bottom:40px}
 .testimonial-card{
   background:var(--lav-50);border:1px solid var(--line);border-radius:var(--r-card);
   padding:30px 28px;display:flex;flex-direction:column;position:relative;
